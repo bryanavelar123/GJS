@@ -3,7 +3,7 @@ set -euo pipefail
 mkdir -p diagnostics
 APK=$(find android/app/build/outputs/apk/release -name '*.apk' -type f -print -quit)
 test -s "$APK"
-PKG=com.horti.mercadofresco
+PKG=com.hortifruti.verdelimao
 adb install -r "$APK"
 adb logcat -c
 adb shell am force-stop "$PKG" || true
@@ -17,7 +17,7 @@ grep -E -A 12 'FATAL EXCEPTION|AndroidRuntime:|ReactNativeJS:|Fatal signal|Unabl
 PID=$(adb shell pidof "$PKG" | tr -d '\r' || true)
 echo "pidof: $PID" | tee diagnostics/result.txt
 if [ -z "$PID" ]; then
-  echo "FALHA: Horti fecha sozinho ao iniciar." | tee -a diagnostics/result.txt
+  echo "FALHA: Hortifruti fecha sozinho ao iniciar." | tee -a diagnostics/result.txt
   exit 1
 fi
-echo "OK: Horti aberto após 32 segundos." | tee -a diagnostics/result.txt
+echo "OK: Hortifruti aberto após 32 segundos." | tee -a diagnostics/result.txt
