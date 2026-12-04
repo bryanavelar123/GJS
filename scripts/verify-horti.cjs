@@ -12,7 +12,7 @@ assert.equal(app.name, 'Hortifruti Verde Limão');
 assert.equal(app.android.package, 'com.hortifruti.verdelimao');
 assert.equal(app.android.versionCode, 1);
 assert.equal(app.newArchEnabled,false);
-assert.match(source,/horti\./);
+assert.ok(source.includes('Hortifruti Verde Limão'), 'Marca Verde Limão ausente no HTML');
 assert.match(source,/data:image\/jpeg;base64,/);
 assert.match(source,/checkout/);
 assert.match(source,/cart/);
