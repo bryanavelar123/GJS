@@ -1,0 +1,24 @@
+name: Verify Verde Limão original logo
+on:
+  push:
+    branches:
+      - feature/horti-logo-original-v101
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  image-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restaurar logo e conferir original por SHA
+        run: node scripts/repair-horti-logo.cjs
+      - name: Verificar decodificação
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          im=Image.open('assets/logo-verde-limao-original.jpg')
+          im.load()
+          print('Logo válida:', im.size)
+          PY
