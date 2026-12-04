@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Horti Mercado Fresco",
-    "slug": "horti-mercado-fresco",
+    "name": "Hortifruti Verde Limão",
+    "slug": "hortifruti-verde-limao",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/horti-icon.jpg",
     "userInterfaceStyle": "light",
     "backgroundColor": "#184c36",
     "android": {
-      "package": "com.horti.mercadofresco",
+      "package": "com.hortifruti.verdelimao",
       "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/horti-icon.jpg",
@@ -18,7 +18,7 @@
       "predictiveBackGestureEnabled": false
     },
     "ios": {
-      "bundleIdentifier": "com.horti.mercadofresco",
+      "bundleIdentifier": "com.hortifruti.verdelimao",
       "supportsTablet": true
     },
     "newArchEnabled": false
