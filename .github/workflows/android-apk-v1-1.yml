@@ -1,4 +1,4 @@
-name: Horti Mercado Fresco - APK Android
+name: Hortifruti Verde Limão - APK Android
 
 on:
   push:
@@ -34,7 +34,7 @@ jobs:
         run: |
           npm run verify:android
           npx expo config --type public --json > /tmp/horti-config.json
-          node -e "const c=require('/tmp/horti-config.json');if(c.android.versionCode!==1 || c.android.package!=='com.horti.mercadofresco' || c.newArchEnabled!==false) process.exit(1)"
+          node -e "const c=require('/tmp/horti-config.json');if(c.android.versionCode!==1 || c.android.package!=='com.hortifruti.verdelimao' || c.newArchEnabled!==false) process.exit(1)"
       - name: Verificar empacotamento Android
         run: npx expo export --platform android --output-dir /tmp/horti-bundle
 
@@ -74,9 +74,9 @@ jobs:
       - name: Preparar APK e SHA
         run: |
           mkdir -p dist
-          cp android/app/build/outputs/apk/release/app-release.apk dist/Horti-Mercado-Fresco-v1.0.0.apk
+          cp android/app/build/outputs/apk/release/app-release.apk dist/Hortifruti-Verde-Limao-v1.0.0.apk
           cd dist
-          sha256sum Horti-Mercado-Fresco-v1.0.0.apk > SHA256.txt
+          sha256sum Hortifruti-Verde-Limao-v1.0.0.apk > SHA256.txt
       - name: Publicar APK (somente após teste aprovado)
         uses: actions/upload-artifact@v4
         with:
@@ -87,17 +87,17 @@ jobs:
       - name: Criar link público permanente do APK de teste
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: horti-android-v1.0.0-test
+          tag_name: hortifruti-verde-limao-android-v1.0.0-test
           target_commitish: feature/horti-mercado-fresco-android
-          name: Horti Mercado Fresco Android 1.0.0 (teste)
+          name: Hortifruti Verde Limão Android 1.0.0 (teste)
           prerelease: true
           draft: false
           fail_on_unmatched_files: true
           body: |
-            APK de teste Horti Mercado Fresco: mercado de hortifruti com 12 fotos incorporadas, busca, categorias, carrinho, retirada/entrega, painel demonstrativo e pedidos por WhatsApp configurável.
+            APK de teste Hortifruti Verde Limão: mercado de hortifruti com 12 fotos incorporadas, busca, categorias, carrinho, retirada/entrega, painel demonstrativo e pedidos por WhatsApp configurável.
             Projeto baseado no HTML enviado pelo usuário. Os preços e estoques são exemplos; sem pagamento online nem backend compartilhado.
             Gerado da branch feature/horti-mercado-fresco-android, separado do app GJS original.
             APK compilado e testado em Android 10; validar em aparelho real antes de distribuir.
           files: |
-            dist/Horti-Mercado-Fresco-v1.0.0.apk
+            dist/Hortifruti-Verde-Limao-v1.0.0.apk
             dist/SHA256.txt
