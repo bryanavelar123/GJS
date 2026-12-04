@@ -1,42 +1,37 @@
 {
   "expo": {
-    "name": "gjs",
-    "slug": "gjs",
-    "version": "1.0.0",
+    "name": "Hortifruti Verde Limão",
+    "slug": "hortifruti-verde-limao",
+    "version": "1.0.1",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "gjs",
-    "userInterfaceStyle": "automatic",
-    "ios": {
-      "icon": "./assets/expo.icon"
-    },
+    "icon": "./assets/logo-verde-limao-original.jpg",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#000000",
     "android": {
+      "package": "com.hortifruti.verdelimao",
+      "versionCode": 2,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/logo-verde-limao-original.jpg",
+        "backgroundColor": "#000000"
       },
+      "softwareKeyboardLayoutMode": "resize",
       "predictiveBackGestureEnabled": false
     },
-    "web": {
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
+    "ios": {
+      "bundleIdentifier": "com.hortifruti.verdelimao",
+      "supportsTablet": true
     },
+    "newArchEnabled": false,
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#000000",
+          "image": "./assets/logo-verde-limao-original.jpg",
+          "imageWidth": 260,
+          "resizeMode": "contain"
         }
       ]
-    ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    }
+    ]
   }
 }
