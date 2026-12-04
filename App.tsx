@@ -26,7 +26,7 @@ export default function App() {
       if (!/^https:\/\/wa\.me\/55\d{10,11}\?text=/.test(action.url)) return;
       await Linking.openURL(action.url);
     } catch {
-      Alert.alert('Horti', 'Não foi possível abrir o WhatsApp. Configure o número da loja.');
+      Alert.alert('Hortifruti Verde Limão', 'Não foi possível abrir o WhatsApp. Configure o número da loja.');
     }
   }, []);
   return (
