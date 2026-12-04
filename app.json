@@ -1,53 +1,25 @@
 {
   "expo": {
-    "name": "GJS Montagem de Móveis",
-    "slug": "gjs",
-    "version": "1.0.6",
+    "name": "Horti Mercado Fresco",
+    "slug": "horti-mercado-fresco",
+    "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/logo-gjs.jpg",
-    "scheme": "gjs",
-    "userInterfaceStyle": "dark",
-    "ios": {
-      "icon": "./assets/expo.icon"
-    },
+    "icon": "./assets/horti-icon.jpg",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#184c36",
     "android": {
+      "package": "com.horti.mercadofresco",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#000000",
-        "foregroundImage": "./assets/images/logo-gjs.jpg",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/horti-icon.jpg",
+        "backgroundColor": "#184c36"
       },
-      "predictiveBackGestureEnabled": false,
-      "package": "com.gjs.moveisplanejados",
-      "versionCode": 7,
-      "softwareKeyboardLayoutMode": "resize"
+      "softwareKeyboardLayoutMode": "resize",
+      "predictiveBackGestureEnabled": false
     },
-    "web": {
-      "output": "static",
-      "favicon": "./assets/images/logo-gjs.jpg"
-    },
-    "plugins": [
-      "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "backgroundColor": "#000000",
-          "image": "./assets/images/logo-gjs.jpg",
-          "imageWidth": 110
-        }
-      ],
-      [
-        "expo-image-picker",
-        {
-          "photosPermission": "Permitir que a GJS selecione fotos dos seus projetos.",
-          "cameraPermission": false,
-          "microphonePermission": false
-        }
-      ]
-    ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": false
+    "ios": {
+      "bundleIdentifier": "com.horti.mercadofresco",
+      "supportsTablet": true
     },
     "newArchEnabled": false
   }
