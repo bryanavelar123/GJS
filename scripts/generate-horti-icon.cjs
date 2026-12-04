@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const source = fs.readFileSync(path.join(__dirname, '../src/horti-html.ts'), 'utf8');
+const match = source.match(/data:image\/jpeg;base64,([A-Za-z0-9+/=]+)/);
+if (!match) throw new Error('Foto original não encontrada no HTML Horti');
+const target = path.join(__dirname, '../assets/horti-icon.jpg');
+fs.mkdirSync(path.dirname(target), { recursive: true });
+fs.writeFileSync(target, Buffer.from(match[1], 'base64'));
+console.log('Ícone Horti gerado a partir de foto incorporada: ' + target);
